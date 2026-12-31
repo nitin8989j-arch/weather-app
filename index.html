@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weather App</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="card">
+
+    <div class="search">
+      <input type="text" id="cityInput" placeholder="Enter city name">
+      <button id="searchBtn"><img src="search.svg" alt="Search" width="22"></button>
+    </div>
+
+    <img id="weatherIcon" src="weather.svg" alt="Weather">
+    <h1 id="temperature">1°C</h1>
+    <h2 id="cityName">Berlin</h2>
+
+    <div class="details">
+      <div class="detail">
+        <span class="symbol">💧</span>
+        <div>
+          <p class="value" id="humidity">90%</p>
+          <p class="label">Humidity</p>
+        </div>
+      </div>
+      <div class="detail">
+        <span class="symbol">💨</span>
+        <div>
+          <p class="value" id="windSpeed">2.68 km/h</p>
+          <p class="label">Wind Speed</p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+  <script src="config.js"></script>
+  <script src="script.js"></script>
+
+</body>
+</html>
